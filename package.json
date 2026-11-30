@@ -23,7 +23,7 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "ctrf-html-reporter": "^1.1.22",
-    "junit-to-ctrf": "^0.1.0",
+    "junit-to-ctrf": "^0.2.0",
     "vitepress": "^1.6.4"
   }
 }
